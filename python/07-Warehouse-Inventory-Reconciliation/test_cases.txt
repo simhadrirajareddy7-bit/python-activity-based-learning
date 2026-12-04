@@ -1,0 +1,79 @@
+
+TEST CASES
+WAREHOUSE INVENTORY RECONCILIATION
+
+TEST CASE 1: Stock Matched
+
+Product: Pen
+Opening Stock: 100
+Incoming Quantity: 50
+Dispatched Quantity: 30
+Actual Closing Stock: 120
+Target Stock: 150
+
+Expected Output:
+Expected Closing Stock: 120
+Actual Closing Stock: 120
+Discrepancy: 0
+Status: Matched
+Replenishment Required: 30
+
+
+TEST CASE 2: Stock Shortage
+
+Product: Notebook
+Opening Stock: 100
+Incoming Quantity: 50
+Dispatched Quantity: 30
+Actual Closing Stock: 110
+Target Stock: 150
+
+Expected Output:
+Expected Closing Stock: 120
+Actual Closing Stock: 110
+Discrepancy: -10
+Status: Stock Shortage
+Replenishment Required: 40
+
+
+TEST CASE 3: Stock Surplus
+
+Product: Pencil
+Opening Stock: 100
+Incoming Quantity: 50
+Dispatched Quantity: 30
+Actual Closing Stock: 130
+Target Stock: 150
+
+Expected Output:
+Expected Closing Stock: 120
+Actual Closing Stock: 130
+Discrepancy: 10
+Status: Stock Surplus
+Replenishment Required: 20
+
+
+TEST CASE 4: Invalid Dispatch
+
+Product: Book
+Opening Stock: 20
+Incoming Quantity: 10
+Dispatched Quantity: 50
+Actual Closing Stock: 0
+Target Stock: 20
+
+Expected Output:
+Invalid dispatch: insufficient available stock
+
+
+TEST CASE 5: Negative Stock
+
+Product: Bag
+Opening Stock: -10
+Incoming Quantity: 20
+Dispatched Quantity: 5
+Actual Closing Stock: 5
+Target Stock: 20
+
+Expected Output:
+Invalid stock quantity

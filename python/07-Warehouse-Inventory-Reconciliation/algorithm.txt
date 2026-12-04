@@ -1,0 +1,67 @@
+
+ALGORITHM: WAREHOUSE INVENTORY RECONCILIATION
+
+1. Start.
+
+2. Read the number of products.
+
+3. Validate the number of products.
+
+4. Repeat for each product:
+
+   a. Read product name.
+   b. Read opening stock.
+   c. Read incoming quantity.
+   d. Read dispatched quantity.
+   e. Read actual closing stock.
+   f. Read target stock.
+
+5. Validate all stock quantities.
+
+6. Calculate available stock:
+
+   Available Stock = Opening Stock + Incoming Stock
+
+7. Check whether dispatched quantity exceeds
+   available stock.
+
+8. If invalid:
+   Display an error and skip the product.
+
+9. Otherwise calculate expected closing stock:
+
+   Expected Closing = Available Stock - Dispatched
+
+10. Calculate discrepancy:
+
+    Discrepancy = Actual Closing - Expected Closing
+
+11. Identify inventory status:
+
+    If discrepancy = 0:
+        Status = Matched
+
+    If discrepancy < 0:
+        Status = Stock Shortage
+
+    If discrepancy > 0:
+        Status = Stock Surplus
+
+12. Calculate replenishment:
+
+    Replenishment = Maximum of
+    (0, Target Stock - Actual Closing)
+
+13. Store product details.
+
+14. Repeat for all products.
+
+15. Calculate total expected stock.
+
+16. Calculate total actual stock.
+
+17. Calculate total replenishment required.
+
+18. Display the inventory reconciliation report.
+
+19. Stop.

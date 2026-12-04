@@ -1,0 +1,24 @@
+START
+
+INPUT patient_name
+INPUT age
+INPUT consultation_fee
+INPUT test_charges
+INPUT medicine_charges
+
+total_bill = consultation_fee + test_charges + medicine_charges
+
+IF age < 18
+    patient_type = "Child Patient"
+ELSE IF age >= 60
+    patient_type = "Senior Citizen"
+ELSE
+    patient_type = "Adult Patient"
+END IF
+
+DISPLAY patient_name
+DISPLAY age
+DISPLAY patient_type
+DISPLAY total_bill
+
+STOP

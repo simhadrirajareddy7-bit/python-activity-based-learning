@@ -1,0 +1,20 @@
+
+flowchart TD
+    A([Start]) --> B[Store Mobile Plan Details]
+    B --> C[/Enter Data, Calls, Validity and Budget/]
+    C --> D[Initialize Lowest Cost and Best Plan]
+    D --> E[Select Next Mobile Plan]
+    E --> F[Calculate Extra Data and Calls]
+    F --> G[Calculate Total Plan Cost]
+    G --> H{Validity Sufficient and Budget OK?}
+    H -->|Yes| I{Is Cost Lowest?}
+    I -->|Yes| J[Update Best Plan]
+    I -->|No| K{More Plans?}
+    J --> K
+    H -->|No| K
+    K -->|Yes| E
+    K -->|No| L{Any Eligible Plan?}
+    L -->|Yes| M[Display Best Plan]
+    L -->|No| N[Display No Eligible Plan]
+    M --> O([Stop])
+    N --> O

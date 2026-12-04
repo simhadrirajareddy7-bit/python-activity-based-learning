@@ -1,0 +1,48 @@
+
+ALGORITHM: STUDENT TIMETABLE CONFLICT DETECTION
+
+1. Start.
+
+2. Read the number of courses.
+
+3. Validate the number of courses.
+
+4. Create an empty course list.
+
+5. For each course:
+
+   a. Read course name.
+   b. Read scheduled day.
+   c. Read start time.
+   d. Read end time.
+   e. Read room number.
+   f. Validate day and time format.
+   g. Check that end time is later than start time.
+   h. Store details as a tuple.
+
+6. Compare every pair of courses.
+
+7. Check whether both courses are scheduled
+   on the same day.
+
+8. Check whether their time periods overlap.
+
+9. If they overlap:
+   Record a student schedule conflict.
+
+10. If overlapping courses also use the same room:
+    Record a room availability conflict.
+
+11. Display the proposed timetable.
+
+12. Display student schedule conflicts.
+
+13. Display room availability conflicts.
+
+14. If no conflicts exist:
+    Display VALID TIMETABLE.
+
+15. Otherwise:
+    Display TIMETABLE HAS CONFLICTS.
+
+16. Stop.

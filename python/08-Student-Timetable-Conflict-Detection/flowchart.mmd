@@ -1,0 +1,30 @@
+
+flowchart TD
+    A([Start]) --> B[Enter Number of Courses]
+    B --> C{Valid Course Count?}
+    C -->|No| D[Display Invalid Count]
+    C -->|Yes| E[Enter Course Details]
+    E --> F[Validate Day and Time]
+    F --> G{Valid Schedule?}
+    G -->|No| H[Display Invalid Schedule]
+    G -->|Yes| I[Store Course as Tuple]
+    I --> J{More Courses?}
+    J -->|Yes| E
+    J -->|No| K[Compare Every Pair of Courses]
+    K --> L{Same Day and Overlapping Time?}
+    L -->|No| M[Check Next Pair]
+    L -->|Yes| N[Record Student Conflict]
+    N --> O{Same Room?}
+    O -->|Yes| P[Record Room Conflict]
+    O -->|No| M
+    P --> M
+    M --> Q{More Pairs?}
+    Q -->|Yes| K
+    Q -->|No| R[Display Timetable and Conflicts]
+    R --> S{Any Conflicts?}
+    S -->|Yes| T[Display Timetable Has Conflicts]
+    S -->|No| U[Display Valid Timetable]
+    T --> V([Stop])
+    U --> V
+    D --> V
+    H --> V

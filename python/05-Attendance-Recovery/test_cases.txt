@@ -1,0 +1,60 @@
+
+TEST CASES
+Attendance Recovery Computation
+
+TEST CASE 1: Low Attendance
+
+Input:
+Classes Attended: 60
+Total Classes: 100
+
+Expected Output:
+Current Attendance: 60.0%
+Consecutive Classes Required: 60
+Attendance After Recovery: 75.0%
+
+
+TEST CASE 2: Already Eligible
+
+Input:
+Classes Attended: 80
+Total Classes: 100
+
+Expected Output:
+Current Attendance: 80.0%
+Additional Classes Required: 0
+Status: Already Eligible
+
+
+TEST CASE 3: Exactly 75% Attendance
+
+Input:
+Classes Attended: 30
+Total Classes: 40
+
+Expected Output:
+Current Attendance: 75.0%
+Additional Classes Required: 0
+Status: Already Eligible
+
+
+TEST CASE 4: Invalid Attendance
+
+Input:
+Classes Attended: 120
+Total Classes: 100
+
+Expected Output:
+Invalid attendance details
+
+
+TEST CASE 5: Very Low Attendance
+
+Input:
+Classes Attended: 20
+Total Classes: 100
+
+Expected Output:
+Current Attendance: 20.0%
+Consecutive Classes Required: 220
+Attendance After Recovery: 75.0%

@@ -1,0 +1,24 @@
+
+ALGORITHM: MULTI-PLAN TELECOMMUNICATIONS COST OPTIMIZATION
+
+1. Start.
+2. Store mobile plan details in a list of tuples.
+3. Read required data usage.
+4. Read required call minutes.
+5. Read required validity days.
+6. Read the user's budget.
+7. Initialize lowest_cost as None.
+8. Initialize best_plan as an empty string.
+9. Repeat for every mobile plan:
+   a. Extract plan details.
+   b. Calculate extra data usage.
+   c. Calculate extra call usage.
+   d. Calculate extra data charges.
+   e. Calculate extra call charges.
+   f. Calculate total plan cost.
+   g. Check validity and budget conditions.
+   h. Select the lowest-cost eligible plan.
+10. Display plan comparison results.
+11. Display the best eligible plan.
+12. If no plan is eligible, display a message.
+13. Stop.

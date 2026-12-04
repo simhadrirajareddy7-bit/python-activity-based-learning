@@ -1,0 +1,12 @@
+flowchart TD
+    A([Start]) --> B[/Enter patient details/]
+    B --> C[Calculate total bill]
+    C --> D{Age < 18?}
+    D -- Yes --> E[Child Patient]
+    D -- No --> F{Age >= 60?}
+    F -- Yes --> G[Senior Citizen]
+    F -- No --> H[Adult Patient]
+    E --> I[Display bill]
+    G --> I
+    H --> I
+    I --> J([Stop])

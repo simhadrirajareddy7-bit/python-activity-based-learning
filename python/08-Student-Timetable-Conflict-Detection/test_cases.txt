@@ -1,0 +1,120 @@
+
+TEST CASES
+STUDENT TIMETABLE CONFLICT DETECTION
+
+TEST CASE 1: No Conflicts
+
+Input:
+
+Number of Courses: 2
+
+Course 1:
+Name: Python
+Day: Monday
+Start: 09:00
+End: 10:00
+Room: R101
+
+Course 2:
+Name: Maths
+Day: Monday
+Start: 10:00
+End: 11:00
+Room: R102
+
+Expected Output:
+No student schedule conflicts
+No room availability conflicts
+Timetable is VALID
+
+
+TEST CASE 2: Student Schedule Conflict
+
+Input:
+
+Number of Courses: 2
+
+Course 1:
+Name: Python
+Day: Monday
+Start: 09:00
+End: 10:30
+Room: R101
+
+Course 2:
+Name: Maths
+Day: Monday
+Start: 10:00
+End: 11:00
+Room: R102
+
+Expected Output:
+Python and Maths overlap on Monday
+Student Conflicts: 1
+Room Conflicts: 0
+Timetable has CONFLICTS
+
+
+TEST CASE 3: Room Availability Conflict
+
+Input:
+
+Number of Courses: 2
+
+Course 1:
+Name: Python
+Day: Tuesday
+Start: 09:00
+End: 10:00
+Room: R101
+
+Course 2:
+Name: English
+Day: Tuesday
+Start: 09:30
+End: 10:30
+Room: R101
+
+Expected Output:
+Student schedule conflict detected
+Room availability conflict detected
+Room Conflicts: 1
+Timetable has CONFLICTS
+
+
+TEST CASE 4: Different Days
+
+Input:
+
+Course 1:
+Name: Python
+Day: Monday
+Start: 09:00
+End: 10:00
+Room: R101
+
+Course 2:
+Name: Maths
+Day: Tuesday
+Start: 09:00
+End: 10:00
+Room: R101
+
+Expected Output:
+No student schedule conflicts
+No room availability conflicts
+Timetable is VALID
+
+
+TEST CASE 5: Invalid Time
+
+Input:
+
+Course Name: Python
+Day: Monday
+Start: 11:00
+End: 09:00
+Room: R101
+
+Expected Output:
+Invalid time period

@@ -1,0 +1,98 @@
+
+BEGIN
+
+    CREATE empty products list
+    CREATE empty product_ids list
+
+    total_inventory_value = 0
+    valid_records = 0
+    invalid_records = 0
+
+    INPUT number_of_products
+
+    IF number_of_products <= 0 THEN
+
+        DISPLAY "Invalid number of products"
+
+    ELSE
+
+        FOR each product
+
+            INPUT product_id
+            INPUT price
+            INPUT stock
+
+            IF product_id is empty THEN
+
+                DISPLAY "Invalid product ID"
+                invalid_records = invalid_records + 1
+
+            ELSE IF product_id exists in product_ids THEN
+
+                DISPLAY "Duplicate product ID"
+                invalid_records = invalid_records + 1
+
+            ELSE IF price <= 0 OR stock < 0 THEN
+
+                DISPLAY "Invalid price or stock"
+                invalid_records = invalid_records + 1
+
+            ELSE
+
+                product = (product_id, price, stock)
+
+                ADD product to products
+                ADD product_id to product_ids
+
+                valid_records = valid_records + 1
+
+            END IF
+
+        END FOR
+
+        INPUT reorder_level
+        INPUT target_stock
+
+        IF reorder_level < 0 OR target_stock < reorder_level THEN
+
+            DISPLAY "Invalid replenishment settings"
+
+        ELSE
+
+            FOR each product in products
+
+                EXTRACT product_id, price, stock
+
+                inventory_value = price * stock
+
+                total_inventory_value =
+                    total_inventory_value + inventory_value
+
+                DISPLAY product details and inventory value
+
+            END FOR
+
+            DISPLAY valid_records
+            DISPLAY invalid_records
+            DISPLAY total_inventory_value
+
+            FOR each product in products
+
+                IF stock <= reorder_level THEN
+
+                    replenishment_quantity = target_stock - stock
+
+                    DISPLAY product_id
+                    DISPLAY replenishment_quantity
+
+                END IF
+
+            END FOR
+
+            DISPLAY "Audit completed"
+
+        END IF
+
+    END IF
+
+END

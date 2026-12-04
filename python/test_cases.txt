@@ -1,0 +1,29 @@
+TEST CASE 1
+
+Patient Name: Ravi
+Age: 24
+Consultation Fee: 200
+Test Charges: 500
+Medicine Charges: 400
+Expected Total: 1100
+Expected Patient Type: Adult Patient
+
+TEST CASE 2
+
+Patient Name: Sita
+Age: 10
+Consultation Fee: 300
+Test Charges: 200
+Medicine Charges: 100
+Expected Total: 600
+Expected Patient Type: Child Patient
+
+TEST CASE 3
+
+Patient Name: Krishna
+Age: 65
+Consultation Fee: 500
+Test Charges: 1000
+Medicine Charges: 750
+Expected Total: 2250
+Expected Patient Type: Senior Citizen

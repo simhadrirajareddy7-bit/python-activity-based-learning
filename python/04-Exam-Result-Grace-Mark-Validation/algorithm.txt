@@ -1,0 +1,47 @@
+
+ALGORITHM: EXAMINATION RESULT AND GRACE-MARK VALIDATION
+
+1. Start.
+
+2. Read the student name.
+
+3. Read the number of subjects.
+
+4. Check whether the number of subjects is positive.
+
+5. For each subject:
+   a. Read subject name.
+   b. Read maximum marks.
+   c. Read subject pass marks.
+   d. Read obtained marks.
+   e. Validate all entered marks.
+   f. Store subject details in a list.
+
+6. Calculate total maximum marks.
+
+7. Calculate total obtained marks.
+
+8. Identify subjects below their pass marks.
+
+9. Calculate the total grace marks required.
+
+10. Check the grace-mark limit of 5 marks.
+
+11. If required grace marks are within the limit:
+    Apply grace marks to the failed subjects.
+
+12. Ensure final subject marks do not exceed maximum marks.
+
+13. Calculate final total and percentage.
+
+14. Check the pass status of every subject.
+
+15. If all subjects are passed:
+    Determine classification using percentage.
+
+16. Otherwise:
+    Display FAIL.
+
+17. Display the final examination result.
+
+18. Stop.

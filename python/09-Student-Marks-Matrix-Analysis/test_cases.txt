@@ -1,0 +1,121 @@
+
+TEST CASES: STUDENT MARKS MATRIX ANALYSIS
+
+Test Case 1: Normal input
+
+Students: 2
+Subjects: 3
+
+Student names:
+Ravi
+Raju
+
+Subject names:
+Python
+Maths
+English
+
+Marks:
+Ravi: 80, 90, 70
+Raju: 60, 70, 80
+
+Expected results:
+Ravi total = 240
+Ravi average = 80
+Raju total = 210
+Raju average = 70
+
+Top performer: Ravi
+
+Subject averages:
+Python = 70
+Maths = 80
+English = 75
+
+Threshold: 75
+
+Low-average subject:
+Python
+
+
+Test Case 2: Equal top performers
+
+Students: 2
+Subjects: 2
+
+Marks:
+Student A: 80, 70
+Student B: 70, 80
+
+Expected results:
+Student A total = 150
+Student B total = 150
+
+Top performers:
+Student A
+Student B
+
+
+Test Case 3: All subjects above threshold
+
+Students: 2
+Subjects: 2
+
+Marks:
+Student A: 90, 80
+Student B: 80, 90
+
+Threshold: 50
+
+Expected result:
+No subject has an average below the threshold.
+
+
+Test Case 4: Low subject average
+
+Students: 2
+Subjects: 2
+
+Marks:
+Student A: 30, 80
+Student B: 40, 90
+
+Threshold: 50
+
+Expected result:
+First subject average = 35
+First subject is displayed as low average.
+
+
+Test Case 5: Invalid marks
+
+Marks entered: 120
+
+Expected result:
+Invalid marks! Enter marks from 0 to 100.
+
+
+Test Case 6: Negative marks
+
+Marks entered: -5
+
+Expected result:
+Invalid marks! Enter marks from 0 to 100.
+
+
+Test Case 7: Invalid number of students
+
+Students: 0
+Subjects: 3
+
+Expected result:
+Invalid dimensions message.
+
+
+Test Case 8: Invalid number of subjects
+
+Students: 2
+Subjects: 0
+
+Expected result:
+Invalid dimensions message.

@@ -1,0 +1,37 @@
+
+ALGORITHM: ATTENDANCE RECOVERY COMPUTATION
+
+1. Start.
+
+2. Read the number of classes attended.
+
+3. Read the total number of classes conducted.
+
+4. Validate the attendance details.
+
+5. If total classes are zero or negative,
+   display invalid attendance details.
+
+6. If attended classes are negative or greater
+   than total classes, display invalid details.
+
+7. Calculate current attendance percentage.
+
+8. Display current attendance percentage.
+
+9. Check whether attendance is at least 75%.
+
+10. If attendance is already 75% or above:
+    Display already eligible.
+
+11. Otherwise:
+    a. Initialize future = 0.
+    b. Calculate updated attendance percentage.
+    c. If percentage is below 75%, increase future by 1.
+    d. Repeat until attendance reaches 75%.
+
+12. Display minimum consecutive classes required.
+
+13. Calculate and display final attendance percentage.
+
+14. Stop.

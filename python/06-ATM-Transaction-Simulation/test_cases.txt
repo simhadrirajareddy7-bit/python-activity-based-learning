@@ -1,0 +1,99 @@
+
+TEST CASES
+ATM TRANSACTION SEQUENCE SIMULATION
+
+TEST CASE 1: Successful Transactions
+
+Initial Balance: Rs. 1000
+
+Input:
+Number of Transactions: 2
+
+Transaction 1:
+Type: deposit
+Amount: 500
+
+Transaction 2:
+Type: withdraw
+Amount: 200
+
+Expected Output:
+Total Deposits: Rs. 500
+Total Withdrawals: Rs. 200
+Successful Transactions: 2
+Rejected Transactions: 0
+Final Balance: Rs. 1300
+
+
+TEST CASE 2: Insufficient Balance
+
+Initial Balance: Rs. 1000
+
+Input:
+Number of Transactions: 1
+
+Transaction 1:
+Type: withdraw
+Amount: 1500
+
+Expected Output:
+Insufficient balance
+Successful Transactions: 0
+Rejected Transactions: 1
+Final Balance: Rs. 1000
+
+
+TEST CASE 3: Invalid Amount
+
+Initial Balance: Rs. 1000
+
+Input:
+Number of Transactions: 1
+
+Transaction 1:
+Type: deposit
+Amount: 0
+
+Expected Output:
+Invalid amount
+Rejected Transactions: 1
+Final Balance: Rs. 1000
+
+
+TEST CASE 4: Withdrawal Limit Exceeded
+
+Initial Balance: Rs. 1000
+
+Input:
+Number of Transactions: 1
+
+Transaction 1:
+Type: withdraw
+Amount: 6000
+
+Expected Output:
+Withdrawal limit exceeded
+Rejected Transactions: 1
+Final Balance: Rs. 1000
+
+
+TEST CASE 5: Multiple Deposits
+
+Initial Balance: Rs. 1000
+
+Input:
+Number of Transactions: 2
+
+Transaction 1:
+Type: deposit
+Amount: 1000
+
+Transaction 2:
+Type: deposit
+Amount: 500
+
+Expected Output:
+Total Deposits: Rs. 1500
+Successful Transactions: 2
+Rejected Transactions: 0
+Final Balance: Rs. 2500

@@ -1,0 +1,18 @@
+
+flowchart TD
+    A([Start]) --> B[/Enter Attended Classes and Total Classes/]
+    B --> C{Valid Attendance Details?}
+    C -->|No| D[Display Invalid Details]
+    C -->|Yes| E[Calculate Current Percentage]
+    E --> F{Attendance >= 75%?}
+    F -->|Yes| G[Display Already Eligible]
+    F -->|No| H[Set Future Classes = 0]
+    H --> I[Calculate Updated Percentage]
+    I --> J{Updated Percentage >= 75%?}
+    J -->|No| K[Increase Future Classes by 1]
+    K --> I
+    J -->|Yes| L[Display Required Classes]
+    L --> M[Display Final Attendance]
+    G --> N([Stop])
+    M --> N
+    D --> N

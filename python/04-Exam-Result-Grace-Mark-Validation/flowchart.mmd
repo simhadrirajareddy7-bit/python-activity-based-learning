@@ -1,0 +1,28 @@
+
+flowchart TD
+    A([Start]) --> B[Enter Student Name]
+    B --> C[Enter Number of Subjects]
+    C --> D{Valid Number?}
+    D -->|No| E[Display Invalid Input]
+    D -->|Yes| F[Enter Subject Details]
+    F --> G{Marks Valid?}
+    G -->|No| H[Display Invalid Marks]
+    G -->|Yes| I[Store Subject Details]
+    I --> J{More Subjects?}
+    J -->|Yes| F
+    J -->|No| K[Calculate Total Marks]
+    K --> L[Identify Failed Subjects]
+    L --> M[Calculate Grace Marks Required]
+    M --> N{Grace Required <= 5?}
+    N -->|Yes| O[Apply Grace Marks]
+    N -->|No| P[Do Not Apply Grace Marks]
+    O --> Q[Calculate Final Percentage]
+    P --> Q
+    Q --> R{All Subjects Passed?}
+    R -->|Yes| S[Determine Classification]
+    R -->|No| T[Display FAIL]
+    S --> U[Display Final Result]
+    T --> U
+    U --> V([Stop])
+    E --> V
+    H --> V

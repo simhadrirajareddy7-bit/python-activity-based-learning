@@ -1,0 +1,59 @@
+
+PSEUDOCODE
+
+START
+
+    CREATE list of mobile plans
+
+    INPUT data_needed
+    INPUT calls_needed
+    INPUT validity_needed
+    INPUT budget
+
+    SET lowest_cost = NONE
+    SET best_plan = ""
+
+    FOR each plan in plans
+
+        EXTRACT plan details
+
+        CALCULATE extra_data
+        CALCULATE extra_calls
+
+        IF extra_data < 0
+            SET extra_data = 0
+        END IF
+
+        IF extra_calls < 0
+            SET extra_calls = 0
+        END IF
+
+        CALCULATE extra_data_cost
+        CALCULATE extra_call_cost
+
+        total_cost = price + extra_data_cost
+                     + extra_call_cost
+
+        IF validity >= validity_needed
+           AND total_cost <= budget
+
+            IF lowest_cost is NONE
+               OR total_cost < lowest_cost
+
+                lowest_cost = total_cost
+                best_plan = plan name
+
+            END IF
+
+        END IF
+
+    END FOR
+
+    IF best_plan is empty
+        DISPLAY "No eligible plan found"
+    ELSE
+        DISPLAY best_plan
+        DISPLAY lowest_cost
+    END IF
+
+STOP

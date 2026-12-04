@@ -1,0 +1,33 @@
+
+ALGORITHM: STUDENT MARKS MATRIX ANALYSIS
+
+1. Start the program.
+2. Read the number of students.
+3. Read the number of subjects.
+4. Check that both values are greater than zero.
+5. Read all student names.
+6. Read all subject names.
+7. Create an empty marks matrix.
+8. For each student:
+   a. Create an empty row.
+   b. Read marks for every subject.
+   c. Validate that each mark is between 0 and 100.
+   d. Add valid marks to the row.
+   e. Add the completed row to the matrix.
+9. Display the marks matrix.
+10. For each student:
+    a. Calculate total marks.
+    b. Calculate average marks.
+    c. Store the total and average.
+11. Find the highest student total.
+12. Display all students having the highest total.
+13. For each subject:
+    a. Calculate total marks across students.
+    b. Calculate average marks.
+    c. Store the subject total and average.
+14. Read the low-average threshold.
+15. Compare each subject average with the threshold.
+16. Display subjects having averages below the threshold.
+17. If no subject is below the threshold, display a message.
+18. Display the completion message.
+19. Stop.

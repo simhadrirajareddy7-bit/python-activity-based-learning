@@ -1,0 +1,51 @@
+
+ALGORITHM: ATM TRANSACTION SEQUENCE SIMULATION
+
+1. Start.
+
+2. Initialize account balance to Rs. 1000.
+
+3. Set maximum withdrawal limit to Rs. 5000.
+
+4. Initialize deposit, withdrawal and transaction counters.
+
+5. Read the number of transactions.
+
+6. Repeat for each transaction:
+
+   a. Read transaction type.
+   b. Read transaction amount.
+   c. Check whether the amount is positive.
+
+   d. If amount is invalid:
+      Reject the transaction.
+
+   e. Else if transaction type is deposit:
+      Add amount to account balance.
+      Update total deposits.
+      Record successful transaction.
+
+   f. Else if transaction type is withdrawal:
+      Check maximum withdrawal limit.
+      Check available account balance.
+
+      If either condition fails:
+         Reject the transaction.
+
+      Otherwise:
+         Subtract amount from balance.
+         Update total withdrawals.
+         Record successful transaction.
+
+   g. Otherwise:
+      Reject invalid transaction type.
+
+7. Display transaction history.
+
+8. Display total deposits and withdrawals.
+
+9. Display successful and rejected transactions.
+
+10. Display final account balance.
+
+11. Stop.

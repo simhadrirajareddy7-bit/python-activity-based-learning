@@ -1,0 +1,85 @@
+
+PSEUDOCODE
+EXAMINATION RESULT AND GRACE-MARK VALIDATION
+
+START
+
+INPUT student_name
+INPUT number_of_subjects
+
+IF number_of_subjects <= 0
+    DISPLAY "Invalid number of subjects"
+ELSE
+
+    CREATE empty subjects list
+
+    FOR each subject
+
+        INPUT subject_name
+        INPUT maximum_marks
+        INPUT pass_marks
+        INPUT obtained_marks
+
+        VALIDATE entered marks
+
+        STORE subject details
+
+    END FOR
+
+    CALCULATE total_maximum_marks
+    CALCULATE total_obtained_marks
+
+    SET grace_needed = 0
+
+    FOR each subject
+
+        IF obtained_marks < pass_marks
+            grace_needed = grace_needed
+                           + (pass_marks - obtained_marks)
+        END IF
+
+    END FOR
+
+    IF grace_needed <= 5 AND grace_needed > 0
+
+        APPLY required grace marks
+        WITHOUT exceeding maximum marks
+
+    END IF
+
+    CALCULATE final_total
+    CALCULATE percentage
+
+    CHECK every subject pass condition
+
+    IF all subjects passed
+
+        IF percentage >= 75
+            classification = DISTINCTION
+
+        ELSE IF percentage >= 60
+            classification = FIRST CLASS
+
+        ELSE IF percentage >= 50
+            classification = SECOND CLASS
+
+        ELSE
+            classification = PASS CLASS
+
+        END IF
+
+        DISPLAY PASS
+        DISPLAY classification
+
+    ELSE
+
+        DISPLAY FAIL
+        DISPLAY failed subjects
+
+    END IF
+
+    DISPLAY final marks and percentage
+
+END IF
+
+STOP

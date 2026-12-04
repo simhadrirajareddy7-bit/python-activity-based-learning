@@ -1,0 +1,39 @@
+
+ALGORITHM: RETAIL BILLING WITH MULTIPLE DISCOUNT RULES
+
+1. Start.
+
+2. Create an empty list to store product details.
+
+3. Read the number of products.
+
+4. Check whether the number of products is positive.
+
+5. Repeat for each product:
+
+   a. Read product name.
+   b. Read product category.
+   c. Read product quantity.
+   d. Read price per item.
+   e. Validate quantity and price.
+   f. Select the tax rate according to category.
+   g. Store product details in the list.
+
+6. Calculate the subtotal of all products.
+
+7. Check whether subtotal is at least Rs. 1000.
+
+8. If eligible, calculate 10% discount.
+   Limit the maximum discount to Rs. 500.
+
+9. Calculate the discount proportion for each product.
+
+10. Calculate the discounted amount for each product.
+
+11. Calculate category-specific tax for each product.
+
+12. Calculate the final bill.
+
+13. Display the itemized invoice.
+
+14. Stop.

@@ -1,0 +1,74 @@
+
+PSEUDOCODE
+RETAIL BILLING WITH MULTIPLE DISCOUNT RULES
+
+START
+
+    CREATE empty product list
+
+    INPUT number_of_products
+
+    IF number_of_products <= 0
+        DISPLAY "Invalid number of products"
+
+    ELSE
+
+        FOR each product
+
+            INPUT product_name
+            INPUT category
+            INPUT quantity
+            INPUT price
+
+            IF quantity <= 0 OR price < 0
+                DISPLAY "Invalid product details"
+                STOP
+            END IF
+
+            IF category = electronics
+                tax_rate = 18
+            ELSE IF category = clothing
+                tax_rate = 5
+            ELSE IF category = stationery
+                tax_rate = 5
+            ELSE IF category = grocery
+                tax_rate = 0
+            ELSE
+                DISPLAY "Invalid category"
+                STOP
+            END IF
+
+            STORE product details in list
+
+        END FOR
+
+        CALCULATE subtotal
+
+        IF subtotal >= 1000
+            discount = subtotal * 0.10
+            discount = MIN(discount, 500)
+        ELSE
+            discount = 0
+        END IF
+
+        CALCULATE discount proportion
+
+        FOR each product
+
+            CALCULATE item total
+            CALCULATE item discount
+            CALCULATE discounted amount
+            CALCULATE category tax
+
+        END FOR
+
+        CALCULATE total tax
+
+        final_amount = subtotal - discount + total_tax
+
+        DISPLAY itemized invoice
+        DISPLAY final amount
+
+    END IF
+
+STOP

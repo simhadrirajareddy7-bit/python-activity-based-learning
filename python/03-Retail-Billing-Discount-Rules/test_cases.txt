@@ -1,0 +1,66 @@
+
+TEST CASES
+Retail Billing with Multiple Discount Rules
+
+TEST CASE 1: Clothing Purchase
+
+Input:
+Number of Products: 1
+Product Name: Bag
+Category: clothing
+Quantity: 2
+Price: Rs. 600
+
+Expected Output:
+Subtotal = Rs. 1200
+Discount = Rs. 120
+GST = Rs. 54
+Final Bill = Rs. 1134
+
+
+TEST CASE 2: Stationery Purchase
+
+Input:
+Number of Products: 1
+Product Name: Pen
+Category: stationery
+Quantity: 2
+Price: Rs. 100
+
+Expected Output:
+Subtotal = Rs. 200
+Discount = Rs. 0
+GST = Rs. 10
+Final Bill = Rs. 210
+
+
+TEST CASE 3: Electronics Purchase
+
+Input:
+Number of Products: 1
+Product Name: Headset
+Category: electronics
+Quantity: 2
+Price: Rs. 5000
+
+Expected Output:
+Subtotal = Rs. 10000
+Discount = Rs. 500
+GST = Rs. 1710
+Final Bill = Rs. 11210
+
+
+TEST CASE 4: Grocery Purchase
+
+Input:
+Number of Products: 1
+Product Name: Rice
+Category: grocery
+Quantity: 5
+Price: Rs. 100
+
+Expected Output:
+Subtotal = Rs. 500
+Discount = Rs. 0
+GST = Rs. 0
+Final Bill = Rs. 500

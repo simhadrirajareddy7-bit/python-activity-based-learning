@@ -1,0 +1,25 @@
+
+flowchart TD
+    A([Start]) --> B[Enter Number of Products]
+    B --> C{Valid Product Count?}
+    C -->|No| D[Display Invalid Count]
+    C -->|Yes| E[Enter Product Details]
+    E --> F[Validate Stock Quantities]
+    F --> G{Valid Quantities?}
+    G -->|No| H[Display Invalid Stock]
+    G -->|Yes| I[Calculate Available Stock]
+    I --> J{Dispatch <= Available Stock?}
+    J -->|No| K[Reject Product Record]
+    J -->|Yes| L[Calculate Expected Closing Stock]
+    L --> M[Compare Actual and Expected Stock]
+    M --> N[Identify Shortage or Surplus]
+    N --> O[Calculate Replenishment]
+    O --> P[Store Product Details]
+    H --> Q{More Products?}
+    K --> Q
+    P --> Q
+    Q -->|Yes| E
+    Q -->|No| R[Calculate Inventory Totals]
+    R --> S[Display Reconciliation Report]
+    S --> T([Stop])
+    D --> T

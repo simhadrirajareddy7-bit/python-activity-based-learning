@@ -1,0 +1,76 @@
+
+PSEUDOCODE
+WAREHOUSE INVENTORY RECONCILIATION
+
+START
+
+INPUT number_of_products
+
+IF number_of_products <= 0
+
+    DISPLAY "Invalid number of products"
+
+ELSE
+
+    CREATE inventory list
+
+    FOR each product
+
+        INPUT product_name
+        INPUT opening_stock
+        INPUT incoming_quantity
+        INPUT dispatched_quantity
+        INPUT actual_closing_stock
+        INPUT target_stock
+
+        IF any stock quantity is negative
+
+            DISPLAY "Invalid stock quantity"
+            CONTINUE
+
+        END IF
+
+        available_stock = opening_stock + incoming_quantity
+
+        IF dispatched_quantity > available_stock
+
+            DISPLAY "Invalid dispatch"
+            CONTINUE
+
+        END IF
+
+        expected_closing =
+            available_stock - dispatched_quantity
+
+        discrepancy =
+            actual_closing_stock - expected_closing
+
+        IF discrepancy = 0
+            status = "Matched"
+
+        ELSE IF discrepancy < 0
+            status = "Stock Shortage"
+
+        ELSE
+            status = "Stock Surplus"
+
+        END IF
+
+        replenishment = MAX(
+            0,
+            target_stock - actual_closing_stock
+        )
+
+        STORE product details in inventory
+
+    END FOR
+
+    CALCULATE total expected stock
+    CALCULATE total actual stock
+    CALCULATE total replenishment
+
+    DISPLAY inventory report
+
+END IF
+
+STOP

@@ -1,0 +1,91 @@
+
+TEST CASES
+Examination Result and Grace-Mark Validation
+
+TEST CASE 1: Grace Marks Required
+
+Student Name: Raja
+
+Subject 1:
+Maximum Marks: 100
+Pass Marks: 40
+Obtained Marks: 38
+
+Subject 2:
+Maximum Marks: 100
+Pass Marks: 40
+Obtained Marks: 60
+
+Subject 3:
+Maximum Marks: 100
+Pass Marks: 40
+Obtained Marks: 70
+
+Expected Output:
+Grace Marks Awarded: 2
+Total Marks: 170
+Percentage: 56.67%
+Result: PASS
+Classification: SECOND CLASS
+
+
+TEST CASE 2: Grace Limit Exceeded
+
+Student Name: Raja
+
+Subject 1:
+Maximum Marks: 100
+Pass Marks: 40
+Obtained Marks: 30
+
+Subject 2:
+Maximum Marks: 100
+Pass Marks: 40
+Obtained Marks: 60
+
+Subject 3:
+Maximum Marks: 100
+Pass Marks: 40
+Obtained Marks: 70
+
+Expected Output:
+Grace Marks Awarded: 0
+Result: FAIL
+Failed Subject: Subject 1
+
+
+TEST CASE 3: All Subjects Passed
+
+Student Name: Raja
+
+Subject 1:
+Maximum Marks: 100
+Pass Marks: 40
+Obtained Marks: 80
+
+Subject 2:
+Maximum Marks: 100
+Pass Marks: 40
+Obtained Marks: 75
+
+Subject 3:
+Maximum Marks: 100
+Pass Marks: 40
+Obtained Marks: 90
+
+Expected Output:
+Grace Marks Awarded: 0
+Total Marks: 245
+Percentage: 81.67%
+Result: PASS
+Classification: DISTINCTION
+
+
+TEST CASE 4: Invalid Marks
+
+Maximum Marks: 100
+Pass Marks: 40
+Obtained Marks: 110
+
+Expected Output:
+Invalid obtained marks

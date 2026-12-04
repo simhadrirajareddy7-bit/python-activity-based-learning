@@ -1,0 +1,29 @@
+
+flowchart TD
+    A([Start]) --> B[/Enter number of products/]
+    B --> C{Number greater than zero?}
+    C -- No --> D[Display invalid number]
+    D --> Z([Stop])
+    C -- Yes --> E[Initialize product lists and counters]
+    E --> F[/Enter product ID, price and stock/]
+    F --> G{Record valid?}
+    G -- No --> H[Increase invalid record count]
+    G -- Yes --> I[Create product tuple]
+    I --> J[Add tuple to product list]
+    H --> K{More products?}
+    J --> K
+    K -- Yes --> F
+    K -- No --> L[/Enter reorder level and target stock/]
+    L --> M{Settings valid?}
+    M -- No --> N[Display invalid settings]
+    N --> Z
+    M -- Yes --> O[Calculate inventory value]
+    O --> P[Display catalogue report]
+    P --> Q{Stock less than or equal to reorder level?}
+    Q -- Yes --> R[Calculate replenishment quantity]
+    Q -- No --> S[Check next product]
+    R --> S
+    S --> T{More products?}
+    T -- Yes --> Q
+    T -- No --> U[Display total inventory value and audit summary]
+    U --> V([Stop])

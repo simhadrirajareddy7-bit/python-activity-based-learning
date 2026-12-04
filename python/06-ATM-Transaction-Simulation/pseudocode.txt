@@ -1,0 +1,81 @@
+
+PSEUDOCODE
+ATM TRANSACTION SEQUENCE SIMULATION
+
+START
+
+balance = 1000
+maximum_withdrawal = 5000
+
+total_deposits = 0
+total_withdrawals = 0
+
+successful_transactions = 0
+rejected_transactions = 0
+
+INPUT n
+
+IF n <= 0
+    DISPLAY "Invalid number of transactions"
+
+ELSE
+
+    REPEAT n TIMES
+
+        INPUT action
+        INPUT amount
+
+        IF amount <= 0
+
+            DISPLAY "Invalid amount"
+            rejected_transactions += 1
+
+        ELSE IF action = "deposit"
+
+            balance = balance + amount
+            total_deposits += amount
+            successful_transactions += 1
+
+            DISPLAY "Deposit successful"
+
+        ELSE IF action = "withdraw"
+
+            IF amount > maximum_withdrawal
+
+                DISPLAY "Withdrawal limit exceeded"
+                rejected_transactions += 1
+
+            ELSE IF amount > balance
+
+                DISPLAY "Insufficient balance"
+                rejected_transactions += 1
+
+            ELSE
+
+                balance = balance - amount
+                total_withdrawals += amount
+                successful_transactions += 1
+
+                DISPLAY "Withdrawal successful"
+
+            END IF
+
+        ELSE
+
+            DISPLAY "Invalid transaction type"
+            rejected_transactions += 1
+
+        END IF
+
+    END REPEAT
+
+    DISPLAY transaction history
+    DISPLAY total deposits
+    DISPLAY total withdrawals
+    DISPLAY successful transactions
+    DISPLAY rejected transactions
+    DISPLAY final balance
+
+END IF
+
+STOP

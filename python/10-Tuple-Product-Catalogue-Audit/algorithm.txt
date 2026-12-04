@@ -1,0 +1,55 @@
+
+ALGORITHM: TUPLE-BASED PRODUCT CATALOGUE AUDIT
+
+1. Start the program.
+
+2. Initialize an empty product list and product ID list.
+
+3. Initialize total inventory value, valid records and invalid records to zero.
+
+4. Read the number of products.
+
+5. If the number of products is less than or equal to zero:
+   Display an invalid input message.
+
+6. Otherwise, repeat for each product:
+
+   a. Read product ID.
+   b. Read product price.
+   c. Read stock quantity.
+   d. Check whether product ID is empty.
+   e. Check whether product ID already exists.
+   f. Check whether price is greater than zero.
+   g. Check whether stock quantity is non-negative.
+   h. If invalid, increase invalid record count.
+   i. Otherwise, create a tuple containing product ID, price and stock.
+   j. Add the tuple to the product list.
+   k. Increase valid record count.
+
+7. Read reorder level and target stock.
+
+8. Validate replenishment settings.
+
+9. For every valid product tuple:
+
+   a. Extract product ID, price and stock.
+   b. Calculate inventory value.
+   c. Add inventory value to total inventory value.
+   d. Display product information.
+
+10. Display the total number of valid and invalid records.
+
+11. Display total inventory value.
+
+12. For each product:
+
+    a. Compare stock quantity with reorder level.
+    b. If stock is less than or equal to reorder level:
+       Calculate replenishment quantity.
+    c. Display product ID and replenishment quantity.
+
+13. If no products require replenishment, display a message.
+
+14. Display audit completion message.
+
+15. Stop.

@@ -1,0 +1,12 @@
+Step 1: Start the program.
+Step 2: Enter the patient's name.
+Step 3: Enter the patient's age.
+Step 4: Enter consultation fee.
+Step 5: Enter test charges.
+Step 6: Enter medicine charges.
+Step 7: Calculate total bill.
+Step 8: If age is below 18, classify as Child Patient.
+Step 9: If age is 60 or above, classify as Senior Citizen.
+Step 10: Otherwise, classify as Adult Patient.
+Step 11: Display patient details and total bill.
+Step 12: Stop the program.

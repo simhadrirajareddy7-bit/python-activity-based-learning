@@ -1,0 +1,138 @@
+
+TEST CASES: TUPLE-BASED PRODUCT CATALOGUE AUDIT
+
+Test Case 1: Normal product records
+
+Number of products: 2
+
+Product 1:
+ID: P101
+Price: 100
+Stock: 20
+
+Product 2:
+ID: P102
+Price: 200
+Stock: 15
+
+Reorder level: 10
+Target stock: 30
+
+Expected result:
+
+P101 inventory value = Rs. 2000
+P102 inventory value = Rs. 3000
+
+Total inventory value = Rs. 5000
+
+No products require replenishment.
+
+
+Test Case 2: Product requiring replenishment
+
+Product:
+ID: P103
+Price: 150
+Stock: 5
+
+Reorder level: 10
+Target stock: 30
+
+Expected result:
+
+Product ID: P103
+Current stock: 5
+Replenishment required: 25
+
+
+Test Case 3: Duplicate product ID
+
+Product 1:
+ID: P101
+Price: 100
+Stock: 20
+
+Product 2:
+ID: P101
+Price: 200
+Stock: 15
+
+Expected result:
+
+Second product rejected.
+Duplicate Product ID.
+Invalid records = 1.
+
+
+Test Case 4: Invalid price
+
+Product:
+ID: P104
+Price: -50
+Stock: 10
+
+Expected result:
+
+Invalid record: Price or stock quantity.
+
+
+Test Case 5: Negative stock
+
+Product:
+ID: P105
+Price: 100
+Stock: -5
+
+Expected result:
+
+Invalid record: Price or stock quantity.
+
+
+Test Case 6: Empty product ID
+
+Product:
+ID: Empty
+Price: 100
+Stock: 10
+
+Expected result:
+
+Invalid record: Product ID cannot be empty.
+
+
+Test Case 7: Invalid text input
+
+Price: ABC
+
+Expected result:
+
+Invalid input: Enter numeric price and stock.
+
+
+Test Case 8: No products entered
+
+Number of products: 0
+
+Expected result:
+
+Number of products must be greater than zero.
+
+
+Test Case 9: Invalid replenishment settings
+
+Reorder level: -5
+Target stock: 30
+
+Expected result:
+
+Reorder level and target stock cannot be negative.
+
+
+Test Case 10: Target stock below reorder level
+
+Reorder level: 20
+Target stock: 10
+
+Expected result:
+
+Target stock must not be below reorder level.

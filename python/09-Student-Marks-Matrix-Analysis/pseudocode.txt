@@ -1,0 +1,81 @@
+
+BEGIN
+
+    INPUT number_of_students
+    INPUT number_of_subjects
+
+    IF number_of_students <= 0 OR number_of_subjects <= 0 THEN
+        DISPLAY "Invalid dimensions"
+
+    ELSE
+
+        CREATE student_names list
+        CREATE subject_names list
+        CREATE marks_matrix list
+
+        FOR each student
+            INPUT student_name
+            ADD student_name to student_names
+        END FOR
+
+        FOR each subject
+            INPUT subject_name
+            ADD subject_name to subject_names
+        END FOR
+
+        valid_input = TRUE
+
+        FOR each student
+            CREATE empty row
+
+            FOR each subject
+                INPUT mark
+
+                IF mark < 0 OR mark > 100 THEN
+                    DISPLAY "Invalid marks"
+                    valid_input = FALSE
+                    EXIT loops
+                ELSE
+                    ADD mark to row
+                END IF
+            END FOR
+
+            ADD row to marks_matrix
+        END FOR
+
+        IF valid_input = TRUE THEN
+
+            DISPLAY marks_matrix
+
+            FOR each student
+                total = SUM of student's marks
+                average = total / number_of_subjects
+                STORE total and average
+                DISPLAY total and average
+            END FOR
+
+            highest_total = MAXIMUM student total
+
+            DISPLAY all students with highest_total
+
+            FOR each subject
+                CALCULATE subject total
+                CALCULATE subject average
+                DISPLAY subject total and average
+            END FOR
+
+            INPUT low_average_threshold
+
+            FOR each subject
+                IF subject_average < low_average_threshold THEN
+                    DISPLAY subject as low average
+                END IF
+            END FOR
+
+            DISPLAY "Analysis completed"
+
+        END IF
+
+    END IF
+
+END

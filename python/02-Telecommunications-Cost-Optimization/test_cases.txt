@@ -1,0 +1,58 @@
+
+TEST CASES
+Multi-Plan Telecommunications Cost Optimization
+
+TEST CASE 1: Moderate Usage
+
+Input:
+Data Usage: 4 GB
+Call Minutes: 300
+Validity: 28 Days
+Budget: Rs. 300
+
+Expected Output:
+Basic Plan Total Cost = Rs. 239
+Smart Plan Total Cost = Rs. 249
+Best Plan = Basic
+Status = Eligible
+
+
+TEST CASE 2: Higher Usage
+
+Input:
+Data Usage: 12 GB
+Call Minutes: 1200
+Validity: 56 Days
+Budget: Rs. 500
+
+Expected Output:
+Premium Plan Total Cost = Rs. 479
+Unlimited Plan Total Cost = Rs. 599
+Best Plan = Premium
+Status = Eligible
+
+
+TEST CASE 3: Low Budget
+
+Input:
+Data Usage: 5 GB
+Call Minutes: 500
+Validity: 28 Days
+Budget: Rs. 100
+
+Expected Output:
+No eligible mobile plan found.
+
+
+TEST CASE 4: Long Validity
+
+Input:
+Data Usage: 3 GB
+Call Minutes: 100
+Validity: 84 Days
+Budget: Rs. 700
+
+Expected Output:
+Unlimited Plan is eligible.
+Total Cost = Rs. 599
+Best Plan = Unlimited

@@ -1,0 +1,29 @@
+
+flowchart TD
+    A([Start]) --> B[Create Empty Product List]
+    B --> C[/Enter Number of Products/]
+    C --> D{Number Positive?}
+    D -->|No| E[Display Invalid Input]
+    D -->|Yes| F[/Enter Product Details/]
+    F --> G{Quantity and Price Valid?}
+    G -->|No| H[Display Invalid Details]
+    G -->|Yes| I[Select Category Tax Rate]
+    I --> J{Valid Category?}
+    J -->|No| K[Display Invalid Category]
+    J -->|Yes| L[Store Product Details]
+    L --> M{More Products?}
+    M -->|Yes| F
+    M -->|No| N[Calculate Subtotal]
+    N --> O{Subtotal >= 1000?}
+    O -->|Yes| P[Calculate 10% Discount]
+    P --> Q[Apply Maximum Discount Rs.500]
+    O -->|No| R[Discount = 0]
+    Q --> S[Calculate Discounted Amount]
+    R --> S
+    S --> T[Calculate Category Taxes]
+    T --> U[Calculate Final Bill]
+    U --> V[Display Itemized Invoice]
+    V --> W([Stop])
+    E --> W
+    H --> W
+    K --> W

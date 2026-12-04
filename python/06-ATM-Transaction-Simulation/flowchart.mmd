@@ -1,0 +1,27 @@
+
+flowchart TD
+    A([Start]) --> B[Initialize Balance = 1000]
+    B --> C[Set Withdrawal Limit = 5000]
+    C --> D[Enter Number of Transactions]
+    D --> E{Valid Transaction Count?}
+    E -->|No| F[Display Invalid Count]
+    E -->|Yes| G[Enter Transaction Type and Amount]
+    G --> H{Amount Positive?}
+    H -->|No| I[Reject Transaction]
+    H -->|Yes| J{Deposit or Withdraw?}
+    J -->|Deposit| K[Add Amount to Balance]
+    J -->|Withdraw| L{Within Withdrawal Limit?}
+    L -->|No| I
+    L -->|Yes| M{Sufficient Balance?}
+    M -->|No| I
+    M -->|Yes| N[Subtract Amount from Balance]
+    J -->|Invalid| I
+    K --> O[Update Transaction Summary]
+    N --> O
+    I --> O
+    O --> P{More Transactions?}
+    P -->|Yes| G
+    P -->|No| Q[Display Transaction History]
+    Q --> R[Display Final Balance and Summary]
+    R --> S([Stop])
+    F --> S

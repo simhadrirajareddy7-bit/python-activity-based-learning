@@ -1,0 +1,47 @@
+
+PSEUDOCODE
+ATTENDANCE RECOVERY COMPUTATION
+
+START
+
+INPUT attended
+INPUT total
+
+IF total <= 0 OR attended < 0 OR attended > total
+
+    DISPLAY "Invalid attendance details"
+
+ELSE
+
+    percentage = (attended / total) * 100
+
+    DISPLAY percentage
+
+    IF percentage >= 75
+
+        DISPLAY "Already eligible"
+        DISPLAY "Additional classes required: 0"
+
+    ELSE
+
+        future = 0
+
+        WHILE ((attended + future) /
+               (total + future)) * 100 < 75
+
+            future = future + 1
+
+        END WHILE
+
+        DISPLAY future
+
+        final_percentage =
+        ((attended + future) / (total + future)) * 100
+
+        DISPLAY final_percentage
+
+    END IF
+
+END IF
+
+STOP

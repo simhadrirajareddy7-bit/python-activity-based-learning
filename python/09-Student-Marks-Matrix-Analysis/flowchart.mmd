@@ -1,0 +1,20 @@
+
+flowchart TD
+    A([Start]) --> B[/Enter number of students and subjects/]
+    B --> C{Both values greater than zero?}
+    C -- No --> D[Display invalid dimensions]
+    D --> Z([Stop])
+    C -- Yes --> E[Read student names and subject names]
+    E --> F[Enter marks and create nested list]
+    F --> G{All marks between 0 and 100?}
+    G -- No --> H[Display invalid marks]
+    H --> Z
+    G -- Yes --> I[Display marks matrix]
+    I --> J[Calculate student totals and averages]
+    J --> K[Find and display top performer]
+    K --> L[Calculate subject totals and averages]
+    L --> M[/Enter low-average threshold/]
+    M --> N[Compare subject averages with threshold]
+    N --> O[Display subjects below threshold]
+    O --> P[Display analysis completed]
+    P --> Z([Stop])
